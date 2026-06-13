@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parqour - Экосистема Умных Парковок и Цифровой Монетизации</title>
+  <meta name="description" content="Официальный сайт Parqour. Умные парковочные решения, таргетированная реклама Smart DOOH, финтех-скоринг и интеграция EV-зарядок в Казахстане.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css?v=2">
+</head>
+<body class="dark-theme">
+  <!-- Top Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">PARQOUR</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#ecosystem" class="nav-link">Экосистема</a>
+        <a href="#solutions" class="nav-link">Решения</a>
+        <a href="#simulator" class="nav-link">LPR Симулятор</a>
+        <a href="#calculator" class="nav-link">Калькулятор ROI</a>
+        <a href="#smartcity" class="nav-link">Smart City</a>
+        <a href="presentation.html" class="btn btn-secondary nav-btn" style="color: var(--primary-text); border-color: rgba(0, 229, 121, 0.3);">📊 Презентация (Слайды)</a>
+        <a href="#contact" class="btn btn-primary nav-btn">Связаться</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-content">
+      <div class="badge-large">KAIS Case Competition 2026</div>
+      <h1 class="hero-title">Мы превращаем парковки в <span>цифровые платформы</span></h1>
+      <p class="hero-subtitle">Parqour автоматизирует парковки и открывает новые каналы монетизации: таргетированная реклама на шлагбаумах, B2B скоринг данных для банков и инфраструктура EV-зарядок.</p>
+      
+      <div class="hero-ctas">
+        <a href="#simulator" class="btn btn-primary">Посмотреть демо <svg class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+        <a href="#calculator" class="btn btn-secondary">Рассчитать доход</a>
+      </div>
+
+      <!-- Quick Metrics -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num">90%</span>
+          <span class="stat-desc">Доля рынка в Казахстане</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">200+</span>
+          <span class="stat-desc">Крупнейших объектов</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">15M+</span>
+          <span class="stat-desc">Распознанных авто в год</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Ecosystem -->
+  <section class="section" id="ecosystem">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Единая экосистема для B2B партнеров</h2>
+        <p class="section-lead">Мы объединяем владельцев недвижимости, банки, рекламодателей и города в единую интеллектуальную сеть.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card glass-card border-glow">
+          <div class="card-icon blue">🚗</div>
+          <h3>Для ТРЦ и БЦ</h3>
+          <p class="card-desc">Полная автоматизация въезда и выезда, интеграция бесконтактных платежей и рост маржинальности парковочных площадей.</p>
+        </div>
+
+        <div class="card glass-card border-glow">
+          <div class="card-icon green">📊</div>
+          <h3>Для Банков и Финтех</h3>
+          <p class="card-desc">API скоринг платежеспособности заемщиков на основе посещения премиум-локаций и паттернов мобильности автовладельцев.</p>
+        </div>
+
+        <div class="card glass-card border-glow">
+          <div class="card-icon purple">🖥️</div>
+          <h3>Для Рекламодателей</h3>
+          <p class="card-desc">Smart DOOH: показ видеорекламы на экранах выезда, таргетированной по классам и маркам автомобилей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions Showcase -->
+  <section class="section alt-bg" id="solutions">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Новые направления монетизации</h2>
+        <p class="section-lead">Инновационные продукты, запущенные на базе 200+ топ-парковок без повышения тарифов для водителей.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="glass-card flex-column justify-center">
+          <div class="badge-small">Smart DOOH</div>
+          <h3>Распознавание и таргетинг у шлагбаума</h3>
+          <p class="card-desc mb-3">Камера считывает госномер автомобиля на выезде, нейросеть моментально классифицирует марку и класс машины. На дисплее терминала водитель видит индивидуальную рекламу в момент ожидания открытия шлагбаума (5-12 секунд гарантированного внимания).</p>
+          <ul class="bullet-list">
+            <li>Точность классификации марок авто >99%</li>
+            <li>100% досматриваемость рекламы водителями</li>
+            <li>Гибкие настройки CPM и гео-таргетинга</li>
+          </ul>
+        </div>
+        
+        <div class="glass-card flex-column justify-center">
+          <div class="badge-small">EV Charging Hub</div>
+          <h3>Умная зарядка EV-as-a-Service</h3>
+          <p class="card-desc mb-3">Интеграция сетей электрозарядных станций в парковочное пространство Parqour. Камера на въезде направляет водителей электромобилей к свободным зарядным местам. Оплата парковки и зарядки объединена в одно окно в банковских приложениях.</p>
+          <ul class="bullet-list">
+            <li>Бесшовная оплата через QR-код Kaspi/Halyk</li>
+            <li>Приоритетное бронирование умных мест</li>
+            <li>Комиссионная модель RevShare (10-15%)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive LPR Simulator -->
+  <section class="section" id="simulator">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Интерактивный симулятор LPR-камеры</h2>
+        <p class="section-lead">Выберите класс автомобиля, чтобы увидеть, как ИИ-система Parqour распознает его и моментально адаптирует таргетинг рекламы, скоринг и зарядку.</p>
+      </div>
+
+      <div class="grid grid-calc">
+        <!-- Simulator Control Panel -->
+        <div class="glass-card flex-column">
+          <h3>Панель выбора автомобиля</h3>
+          <p class="card-desc mb-4">Нажмите на любой тип автомобиля ниже для имитации въезда/выезда на парковку ТРЦ Esentai Mall.</p>
+          
+          <div class="car-selector-grid">
+            <button class="car-btn active" data-car="premium">
+              <span class="car-emoji">🏎️</span>
+              <div class="car-info">
+                <strong>Porsche Cayenne</strong>
+                <span>Класс: Premium / SUV</span>
+              </div>
+            </button>
+
+            <button class="car-btn" data-car="electric">
+              <span class="car-emoji">⚡</span>
+              <div class="car-info">
+                <strong>Zeekr 001</strong>
+                <span>Класс: EV / Premium</span>
+              </div>
+            </button>
+
+            <button class="car-btn" data-car="budget">
+              <span class="car-emoji">🚗</span>
+              <div class="car-info">
+                <strong>Lada Granta</strong>
+                <span>Класс: Budget / Sedan</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Simulated Screen Display -->
+        <div class="glass-card sim-display-card">
+          <div class="camera-lens">
+            <span class="rec-dot"></span>
+            <span>LPR CAMERA #04 - EXIT FEED</span>
+          </div>
+
+          <div class="simulation-screen" id="simScreen">
+            <!-- Camera frame overlay -->
+            <div class="camera-frame">
+              <div class="corner top-left"></div>
+              <div class="corner top-right"></div>
+              <div class="corner bottom-left"></div>
+              <div class="corner bottom-right"></div>
+              <div class="scanner-line"></div>
+              
+              <div class="plate-recognition-box">
+                <span class="plate-number" id="simPlate">KZ 777 AAA 02</span>
+                <span class="accuracy-tag">CONFIDENCE: 99.8%</span>
+              </div>
+            </div>
+
+            <!-- Dashboard values -->
+            <div class="sim-data-grid">
+              <div class="sim-data-item">
+                <span class="sim-lbl">Распознано как:</span>
+                <strong class="sim-val" id="simCarName">Porsche Cayenne</strong>
+              </div>
+              <div class="sim-data-item">
+                <span class="sim-lbl">Банковский эквайринг:</span>
+                <strong class="sim-val" id="simPayment">Kaspi Pay (Автосписание)</strong>
+              </div>
+              <div class="sim-data-item">
+                <span class="sim-lbl">Скоринг API (Halyk):</span>
+                <strong class="sim-val text-green" id="simScore">95 / 100 (Премиум)</strong>
+              </div>
+            </div>
+
+            <!-- Dynamic DOOH Display Mockup -->
+            <div class="sim-dooh-display">
+              <div class="dooh-header">РЕКЛАМА НА ШЛАГБАУМЕ (DOOH)</div>
+              <div class="dooh-content" id="simDoohAd">
+                <h4>Esentai Boutique Premium</h4>
+                <p>Эксклюзивная закрытая презентация новой коллекции. Покажите этот экран для входа.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B ROI Calculator -->
+  <section class="section alt-bg" id="calculator">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Калькулятор доходов партнера</h2>
+        <p class="section-lead">Оцените потенциальную дополнительную прибыль вашей компании от интеграции в сеть Parqour.</p>
+      </div>
+
+      <div class="grid grid-calc">
+        <!-- Inputs Card -->
+        <div class="glass-card">
+          <h3>Параметры партнерства</h3>
+          <p class="card-desc mb-4">Настройте ползунки под ваш тип бизнеса.</p>
+          
+          <div class="input-group mb-4">
+            <div class="range-labels">
+              <label for="calcPartnerParkings">Количество подключаемых парковок</label>
+              <span class="range-value" id="valPartnerParkings">200</span>
+            </div>
+            <input type="range" id="calcPartnerParkings" min="10" max="500" step="5" value="200">
+          </div>
+
+          <div class="input-group mb-4">
+            <div class="range-labels">
+              <label for="calcPartnerTraffic">Средний трафик (машин/день на одну парковку)</label>
+              <span class="range-value" id="valPartnerTraffic">600</span>
+            </div>
+            <input type="range" id="calcPartnerTraffic" min="50" max="2000" step="50" value="600">
+          </div>
+
+          <div class="input-group mb-4">
+            <div class="range-labels">
+              <label for="calcPartnerCpm">Тариф рекламодателя CPM (KZT)</label>
+              <span class="range-value" id="valPartnerCpm">1 500</span>
+            </div>
+            <input type="range" id="calcPartnerCpm" min="500" max="5000" step="100" value="1500">
+          </div>
+
+          <div class="input-group">
+            <div class="range-labels">
+              <label for="calcPartnerScoring">Ежемесячный объем запросов скоринга</label>
+              <span class="range-value" id="valPartnerScoring">150 000</span>
+            </div>
+            <input type="range" id="calcPartnerScoring" min="10000" max="500000" step="10000" value="150000">
+          </div>
+        </div>
+
+        <!-- Outputs Card -->
+        <div class="glass-card results-gradient">
+          <h3>Ожидаемый годовой доход</h3>
+          <p class="card-desc text-white mb-4">Суммарный прирост выручки от трех новых направлений монетизации:</p>
+
+          <div class="partner-results-list">
+            <div class="p-result-item">
+              <div class="p-result-info">
+                <strong>Smart DOOH Реклама (RevShare владельца)</strong>
+                <span>Вы получаете 40% от продажи показов рекламы на ваших выездах.</span>
+              </div>
+              <div class="p-result-val" id="valPartnerDooh">0 KZT</div>
+            </div>
+
+            <div class="p-result-item">
+              <div class="p-result-info">
+                <strong>B2B Скоринг API (Выручка Parqour)</strong>
+                <span>Плата банков за сверку госномеров и вычисление предиктивного скоринга.</span>
+              </div>
+              <div class="p-result-val" id="valPartnerScoreRev">0 KZT</div>
+            </div>
+
+            <div class="p-result-item">
+              <div class="p-result-info">
+                <strong>Зарядные станции EV (Комиссия сети)</strong>
+                <span>12% маржи от зарядных сессий электромобилей на площадках.</span>
+              </div>
+              <div class="p-result-val" id="valPartnerEvRev">0 KZT</div>
+            </div>
+          </div>
+
+          <div class="divider mt-4"></div>
+
+          <div class="total-revenue-box mt-3 text-center">
+            <span class="total-label text-white">ОБЩИЙ ГОДОВОЙ ПРИРОСТ ВЫРУЧКИ</span>
+            <div class="total-value" id="valPartnerTotal">0 KZT</div>
+            <p class="total-subtext text-white-muted">На основе математической финансовой модели решения KAIS 2026.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smart City & Akimat -->
+  <section class="section" id="smartcity">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Интеграция в экосистему Smart City</h2>
+        <p class="section-lead">Parqour — это не просто коммерческий софт. Это ключевой элемент транспортной безопасности умного города.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="smart-city-card">
+          <div class="big-icon">🛣️</div>
+          <h3>Снижение пробок на 18%</h3>
+          <p>Интеграция с навигационными картами и акиматами для перенаправления трафика до въезда на перегруженные парковки.</p>
+        </div>
+
+        <div class="smart-city-card">
+          <div class="big-icon">👮</div>
+          <h3>Связь с МВД РК и Sergek</h3>
+          <p>Автоматическое сканирование госномеров на въезде на крупные объекты для выявления угнанных авто и должников.</p>
+        </div>
+
+        <div class="smart-city-card">
+          <div class="big-icon">🌿</div>
+          <h3>Экологический мониторинг</h3>
+          <p>Анализ доли экологичных авто (EV, Гибридов) в разных районах городов для стратегического развития сетей зарядных станций.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section alt-bg" id="contact">
+    <div class="container">
+      <div class="grid grid-2">
+        <div class="flex-column justify-center">
+          <h2>Готовы масштабировать ваш бизнес вместе с нами?</h2>
+          <p class="section-lead mb-4">Станьте партнером Parqour сегодня. Подключите вашу парковку, станьте рекламодателем или интегрируйте наше API для банковского скоринга.</p>
+          
+          <div class="contact-details">
+            <p><strong>Адрес:</strong> Республика Казахстан, г. Алматы, пр. Аль-Фараби</p>
+            <p><strong>Дедлайн подачи кейса:</strong> 18 июня, 20:00 (KAIS Case Competition)</p>
+            <p><strong>Телеграм для отправки:</strong> @myextralab</p>
+          </div>
+        </div>
+
+        <!-- Partnership Form -->
+        <div class="glass-card">
+          <h3>Подать заявку на партнерство</h3>
+          <form class="contact-form" id="partnerForm" onsubmit="event.preventDefault(); alert('Спасибо за заявку! Мы свяжемся с вами в течение дня.');">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Ваше имя</label>
+                <input type="text" id="contactName" placeholder="Александр" required>
+              </div>
+              <div class="form-group">
+                <label for="contactCompany">Компания</label>
+                <input type="text" id="contactCompany" placeholder="ТОО Паркинг Центр" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Электронная почта</label>
+              <input type="email" id="contactEmail" placeholder="partner@parqour.kz" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactRole">Интересующее решение</label>
+              <select id="contactRole" required>
+                <option value="owner">Автоматизация парковки и DOOH (Владелец ТРЦ/БЦ)</option>
+                <option value="bank">Скоринг API (Банки и страховые компании)</option>
+                <option value="advertiser">Запуск рекламы DOOH (Рекламодатель)</option>
+                <option value="ev">Установка EV зарядных станций</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 mt-3">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-side">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">PARQOUR</span>
+        </div>
+        <p class="footer-desc mt-2">Лидер в сфере автоматизации парковочных систем в Казахстане и странах СНГ.</p>
+      </div>
+      <div class="footer-links">
+        <strong>KAIS 2026</strong>
+        <a href="#ecosystem">Экосистема</a>
+        <a href="#solutions">Продукты</a>
+        <a href="#simulator">LPR Симулятор</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Parqour. Все права защищены. Разработано в рамках KAIS Case Competition.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

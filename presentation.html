@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Презентация решения: Parqour - KAIS Case Competition 2026</title>
+  <meta name="description" content="Презентация решения кейса KAIS Case Competition 2026: Новые источники монетизации для Parqour и интеграция в Smart City.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <style>
+    /* Styling overrides specifically for slide presentation mode */
+    body {
+      overflow: hidden;
+      height: 100vh;
+      display: flex;
+    }
+    .app-container {
+      display: flex;
+      width: 100vw;
+      height: 100vh;
+    }
+    .slides-wrapper {
+      flex-grow: 1;
+      overflow-y: auto;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 130px);
+    }
+    .slide {
+      display: none;
+      flex-direction: column;
+      gap: 24px;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transform: translateY(15px);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .slide.active {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="dark-theme">
+  <!-- Layout Wrapper -->
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">PARQOUR</span>
+        </div>
+        <div class="sub-brand">BEYOND PARKING</div>
+      </div>
+      
+      <nav class="slide-nav">
+        <ul>
+          <li class="nav-item active" data-slide="1">
+            <span class="slide-num">01</span>
+            <span class="slide-title">Титульный лист</span>
+          </li>
+          <li class="nav-item" data-slide="2">
+            <span class="slide-num">02</span>
+            <span class="slide-title">Контекст и проблемы</span>
+          </li>
+          <li class="nav-item" data-slide="3">
+            <span class="slide-num">03</span>
+            <span class="slide-title">Анализ текущего бизнеса</span>
+          </li>
+          <li class="nav-item" data-slide="4">
+            <span class="slide-num">04</span>
+            <span class="slide-title">Сила сети парковок</span>
+          </li>
+          <li class="nav-item" data-slide="5">
+            <span class="slide-num">05</span>
+            <span class="slide-title">1. Smart DOOH Реклама</span>
+          </li>
+          <li class="nav-item" data-slide="6">
+            <span class="slide-num">06</span>
+            <span class="slide-title">2. B2B Скоринг API</span>
+          </li>
+          <li class="nav-item" data-slide="7">
+            <span class="slide-num">07</span>
+            <span class="slide-title">3. EV-as-a-Service</span>
+          </li>
+          <li class="nav-item" data-slide="8">
+            <span class="slide-num">08</span>
+            <span class="slide-title">Финансовый калькулятор</span>
+          </li>
+          <li class="nav-item" data-slide="9">
+            <span class="slide-num">09</span>
+            <span class="slide-title">Матрица приоритетов</span>
+          </li>
+          <li class="nav-item" data-slide="10">
+            <span class="slide-num">10</span>
+            <span class="slide-title">Дорожная карта запуска</span>
+          </li>
+          <li class="nav-item" data-slide="11">
+            <span class="slide-num">11</span>
+            <span class="slide-title">Партнеры и риски</span>
+          </li>
+          <li class="nav-item" data-slide="12">
+            <span class="slide-num">12</span>
+            <span class="slide-title">Интеграция Smart City</span>
+          </li>
+          <li class="nav-item" data-slide="13">
+            <span class="slide-num">13</span>
+            <span class="slide-title">Заключение</span>
+          </li>
+        </ul>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <a href="index.html" class="btn btn-secondary w-100" style="justify-content: center; font-size: 12px; padding: 10px 0;">🌐 На сайт продукта</a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <header class="top-bar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="slide-counter"><span id="currentSlideNum">01</span> / 13</div>
+      </header>
+
+      <!-- Slides Container -->
+      <section class="slides-wrapper" id="slidesWrapper">
+        
+        <!-- Slide 1: Cover Page -->
+        <article class="slide active" id="slide-1">
+          <div class="hero-bg-glow"></div>
+          <div class="cover-content">
+            <div class="badge-large">KAIS Case Competition 2026</div>
+            <h1 class="main-title">Parqour: Beyond Parking</h1>
+            <p class="main-subtitle">Инновационная экосистема монетизации, масштабирования бизнеса и интеграции в Smart City инфраструктуру Казахстана.</p>
+            <div class="divider-glow"></div>
+            <div class="cover-footer">
+              <div class="footer-meta">
+                <span><strong>Решение кейса:</strong> Разработка новых источников дохода для лидера парковочных технологий.</span>
+              </div>
+              <button class="btn btn-primary btn-next-slide">Начать просмотр <svg class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2: Context and Problem Statement -->
+        <article class="slide" id="slide-2">
+          <h2 class="slide-header">Контекст рынка и вызов</h2>
+          <div class="grid grid-2">
+            <div class="card glass-card border-glow">
+              <h3>Parqour сегодня</h3>
+              <p class="highlight-text">Абсолютный лидер рынка автоматизации парковок Казахстана.</p>
+              <ul class="stats-list">
+                <li>
+                  <span class="stat-num">90%</span>
+                  <span class="stat-desc">Доля рынка «площадочных» парковок</span>
+                </li>
+                <li>
+                  <span class="stat-num">200+</span>
+                  <span class="stat-desc">Объектов под управлением (аэропорты, ТРЦ, БЦ)</span>
+                </li>
+                <li>
+                  <span class="stat-num">20+</span>
+                  <span class="stat-desc">Стран присутствия глобально</span>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="card glass-card border-glow-warning">
+              <h3>Бизнес-вызов</h3>
+              <p class="highlight-text warning-text">Ограниченность традиционных моделей доходов.</p>
+              <p class="card-desc">Текущие модели (подписка за камеры и RevShare от парковки) близки к насыщению на ключевых рынках. Рост за счет добавления 3-5 парковок в месяц стабилен, но требует диверсификации.</p>
+              <div class="alert-box note">
+                <strong>Новый вектор:</strong> Успешная интеграция с банками (оплата в супераппах) доказала ценность API-доступа. Наша задача — раскрыть потенциал этой сети на максимум, создавая новую ценность без повышения базовых тарифов на парковку.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3: Current Business Analysis -->
+        <article class="slide" id="slide-3">
+          <h2 class="slide-header">Анализ текущей модели доходов</h2>
+          <div class="grid grid-3">
+            <div class="card glass-card">
+              <div class="card-icon blue">🚗</div>
+              <h3>SaaS Подписка</h3>
+              <p class="card-desc">Клиенты платят стабильные <strong>100 000 KZT/мес</strong> за каждую камеру распознавания.</p>
+              <div class="card-meta">
+                <span>Прогнозируемый, но линейный доход</span>
+              </div>
+            </div>
+
+            <div class="card glass-card">
+              <div class="card-icon green">💰</div>
+              <h3>Revenue Sharing</h3>
+              <p class="card-desc">Parqour инвестирует в оборудование, получая до <strong>30% дохода</strong> парковки в течение 5 лет.</p>
+              <div class="card-meta">
+                <span>Высокая маржа, но требует капитальных затрат</span>
+              </div>
+            </div>
+
+            <div class="card glass-card">
+              <div class="card-icon purple">🏦</div>
+              <h3>Банковские интеграции</h3>
+              <p class="card-desc">Годовая плата от банков за интеграцию оплаты в их супераппы (Kaspi, Halyk и др.).</p>
+              <div class="card-meta">
+                <span>Новый и масштабируемый B2B поток</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-panel mt-4">
+            <h4>Сильные стороны Parqour:</h4>
+            <div class="flex-row gap-4 justify-between" style="display: flex; gap: 16px; margin-top: 12px;">
+              <div class="feature-tag">🎯 Точность распознавания LPR >99%</div>
+              <div class="feature-tag">⚡️ Полный бесконтактный опыт</div>
+              <div class="feature-tag">📈 Сетевой эффект (200+ топ-локаций)</div>
+              <div class="feature-tag">💻 Готовая интеграция с API банков</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4: Network as a High-Value Asset -->
+        <article class="slide" id="slide-4">
+          <h2 class="slide-header">Почему сеть парковок — золотой актив?</h2>
+          <p class="section-lead">Физические парковки — это не просто места для стоянки. Это критический узел, связывающий физический мир с цифровым поведением платежеспособной аудитории.</p>
+          
+          <div class="grid grid-3">
+            <div class="asset-card">
+              <div class="asset-header">
+                <span class="asset-icon">🚗</span>
+                <h3>Уникальная аудитория</h3>
+              </div>
+              <p>100% пользователей — автовладельцы (наиболее коммерчески привлекательный сегмент для банков и ритейла в РК). Они посещают премиальные локации (Mega, Esentai, Аэропорты).</p>
+            </div>
+            
+            <div class="asset-card">
+              <div class="asset-header">
+                <span class="asset-icon">👁️</span>
+                <h3>Гарантированное внимание</h3>
+              </div>
+              <p>Въезд и выезд через шлагбаум — момент наивысшей концентрации водителя. Взгляд направлен на терминал или экран шлагбаума. Среднее время контакта — от 5 до 12 секунд.</p>
+            </div>
+            
+            <div class="asset-card">
+              <div class="asset-header">
+                <span class="asset-icon">📊</span>
+                <h3>Поведенческие данные</h3>
+              </div>
+              <p>Parqour знает частоту посещений ТРЦ, БЦ, ресторанов, время нахождения там, марку и год выпуска машины (по ИИ-анализу марки). Это готовый профиль потребительских интересов.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 5: Idea 1 - Smart DOOH Advertising -->
+        <article class="slide" id="slide-5">
+          <h2 class="slide-header">Направление 1: Smart DOOH (Цифровая наружная реклама)</h2>
+          <div class="grid grid-2">
+            <div class="card glass-card">
+              <h3>Как это работает</h3>
+              <ol class="step-list">
+                <li>
+                  <strong>Распознавание:</strong> LPR-камера считывает номер и мгновенно определяет марку, класс авто (бюджетный, средний, премиум).
+                </li>
+                <li>
+                  <strong>Таргетинг:</strong> Система за доли секунды подбирает релевантный баннер из рекламного кабинета.
+                </li>
+                <li>
+                  <strong>Показ:</strong> На дисплее терминала выводится персонализированное предложение (например, премиум-автомобилю — реклама бутика в Esentai, семейному минивэну — детские товары).
+                </li>
+              </ol>
+            </div>
+            
+            <div class="card glass-card">
+              <h3>Бизнес-модель и клиенты</h3>
+              <div class="info-group">
+                <span class="info-label">Клиенты:</span>
+                <span class="info-value">Рекламодатели (автодилеры, застройщики, премиум-бренды ТРЦ, банки).</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Почему будут платить:</span>
+                <span class="info-value">Точнейший таргетинг без "пустых" показов, 100% досматриваемость (водитель смотрит на шлагбаум), гео-привязка к месту покупки.</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Модель дохода:</span>
+                <span class="info-value"><strong>CPM (оплата за 1000 показов)</strong>. При тарифе 1 500 KZT CPM и миллионных потоках на 200+ объектах это генерирует огромную чистую прибыль.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 6: Idea 2 - Data Scoring B2B API -->
+        <article class="slide" id="slide-6">
+          <h2 class="slide-header">Направление 2: Альтернативный скоринг B2B API</h2>
+          <div class="grid grid-2">
+            <div class="card glass-card">
+              <h3>Идея монетизации данных</h3>
+              <p>Банки и страховые компании РК постоянно ищут новые предиктивные факторы для оценки платежеспособности клиентов. Данные о перемещениях автомобиля — это мощнейший косвенный признак финансового здоровья.</p>
+              
+              <div class="nested-card">
+                <h4>Примеры использования:</h4>
+                <ul class="bullet-list" style="margin-top: 10px;">
+                  <li><strong>Финтех-скоринг:</strong> Частота посещения премиум-мест (Esentai, Villa Dei Fiori) коррелирует с высокими доходами. Частота парковок у БЦ — признак стабильной занятости.</li>
+                  <li><strong>Автострахование (Smart Insurance):</strong> Парковка ночью на охраняемых паркингах ЖК вместо открытых улиц снижает риск ущерба. Страховые дают скидку на КАСКО за эти данные.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card glass-card">
+              <h3>Бизнес-модель и клиенты</h3>
+              <div class="info-group">
+                <span class="info-label">Клиенты:</span>
+                <span class="info-value">Крупные банки (Kaspi, Halyk, Forte) и страховые компании (Nomad, Eurasian).</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Безопасность и GDPR:</span>
+                <span class="info-value">Данные передаются только с явного согласия пользователя (Consent-based API) при оформлении кредита/страховки в приложении банка.</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Модель дохода:</span>
+                <span class="info-value"><strong>Pay-per-Query (Плата за запрос)</strong>. Банк отправляет госномер при оценке заявки, Parqour возвращает скоринговый балл (оценка от 1 до 100). Стоимость запроса — 200 KZT.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 7: Idea 3 - EV-as-a-Service -->
+        <article class="slide" id="slide-7">
+          <h2 class="slide-header">Направление 3: EV-as-a-Service (Экосистема электромобилей)</h2>
+          <div class="grid grid-2">
+            <div class="card glass-card">
+              <h3>Рынок электромобилей в РК</h3>
+              <p>Рынок EV (Zeekr, BYD, Lixiang) в Казахстане растет лавинообразно. Однако инфраструктура разрозненная: приходится скачивать по 5 разных приложений для зарядки, а парковки теряют машиноместа.</p>
+              
+              <div class="nested-card">
+                <h4>Комплексное решение от Parqour:</h4>
+                <p>Parqour выступает единым интегратором. Камера LPR определяет EV на въезде и предлагает свободный слот через пуш-уведомление в банковском приложении. Оплата зарядки объединена с платой за парковку.</p>
+              </div>
+            </div>
+
+            <div class="card glass-card">
+              <h3>Бизнес-модель и интеграция</h3>
+              <div class="info-group">
+                <span class="info-label">Клиенты:</span>
+                <span class="info-value">Владельцы электромобилей и сети зарядных станций (партнеры).</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Почему люди будут платить:</span>
+                <span class="info-value">Удобство "всё в одном" — зарядка оплачивается автоматически вместе с парковкой через QR/автосписание банка, без лишних приложений.</span>
+              </div>
+              <div class="info-group">
+                <span class="info-label">Модель дохода:</span>
+                <span class="info-value"><strong>Revenue Share с зарядных сессий (10-15%)</strong> + плата за резервирование премиум-места с зарядкой.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 8: Interactive Financial Calculator -->
+        <article class="slide" id="slide-8">
+          <h2 class="slide-header">Интерактивная финансовая модель</h2>
+          <p class="section-lead">Настройте параметры ниже, чтобы рассчитать прогнозируемый дополнительный доход компании Parqour от внедрения трех новых направлений.</p>
+          
+          <div class="grid grid-calc">
+            <!-- Left Side: Inputs -->
+            <div class="card glass-card calculator-inputs">
+              <h3>Параметры модели</h3>
+              
+              <div class="input-group">
+                <div class="range-labels">
+                  <label for="calcParkings">Количество парковок</label>
+                  <span class="range-value" id="valParkings">200</span>
+                </div>
+                <input type="range" id="calcParkings" min="50" max="500" step="10" value="200">
+              </div>
+
+              <div class="input-group">
+                <div class="range-labels">
+                  <label for="calcTraffic">Средний трафик (машин/день на парковку)</label>
+                  <span class="range-value" id="valTraffic">500</span>
+                </div>
+                <input type="range" id="calcTraffic" min="100" max="2000" step="50" value="500">
+              </div>
+
+              <div class="input-group">
+                <div class="range-labels">
+                  <label for="calcCpm">Тариф рекламы CPM (KZT)</label>
+                  <span class="range-value" id="valCpm">1 500</span>
+                </div>
+                <input type="range" id="calcCpm" min="500" max="4000" step="100" value="1500">
+              </div>
+
+              <div class="input-group">
+                <div class="range-labels">
+                  <label for="calcScoringVolume">Запросы скоринга API (в месяц)</label>
+                  <span class="range-value" id="valScoring">100 000</span>
+                </div>
+                <input type="range" id="calcScoringVolume" min="10000" max="500000" step="10000" value="100000">
+              </div>
+
+              <div class="input-group">
+                <div class="range-labels">
+                  <label for="calcEvRate">Электромобили (% от общего трафика)</label>
+                  <span class="range-value" id="valEv">3%</span>
+                </div>
+                <input type="range" id="calcEvRate" min="0.5" max="15" step="0.5" value="3">
+              </div>
+            </div>
+
+            <!-- Right Side: Results -->
+            <div class="card glass-card calculator-results">
+              <h3>Прогноз доп. доходов (в месяц)</h3>
+              
+              <div class="result-row">
+                <div class="result-details">
+                  <span class="result-dot color-dooh"></span>
+                  <div>
+                    <h4>Smart DOOH Реклама</h4>
+                    <p>Показы на барьерах при выезде</p>
+                  </div>
+                </div>
+                <div class="result-number" id="resDooh">0 KZT</div>
+              </div>
+
+              <div class="result-row">
+                <div class="result-details">
+                  <span class="result-dot color-scoring"></span>
+                  <div>
+                    <h4>B2B Скоринг API</h4>
+                    <p>Запросы от банков РК</p>
+                  </div>
+                </div>
+                <div class="result-number" id="resScoring">0 KZT</div>
+              </div>
+
+              <div class="result-row">
+                <div class="result-details">
+                  <span class="result-dot color-ev"></span>
+                  <div>
+                    <h4>EV-as-a-Service</h4>
+                    <p>RevShare от зарядных сессий (12%)</p>
+                  </div>
+                </div>
+                <div class="result-number" id="resEv">0 KZT</div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="total-revenue-box">
+                <span class="total-label">ОБЩИЙ ДОПОЛНИТЕЛЬНЫЙ ДОХОД В ГОД</span>
+                <div class="total-value" id="resTotalAnnual">0 KZT</div>
+                <p class="total-subtext" style="font-size: 10px; color: var(--text-muted); margin-top: 4px;">Прирост маржинальности без изменения тарифов для обычных водителей.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 9: Prioritization Matrix -->
+        <article class="slide" id="slide-9">
+          <h2 class="slide-header">Матрица приоритетов внедрения</h2>
+          <p class="section-lead">Анализ и сравнение предложенных идей по соотношению бизнес-эффекта к сложности и времени реализации.</p>
+          
+          <div class="grid grid-2">
+            <!-- Interactive Visual Matrix -->
+            <div class="card glass-card matrix-container">
+              <div class="matrix-grid">
+                <div class="matrix-quadrant top-left">
+                  <span class="quadrant-title">Быстрые победы (Quick Wins)</span>
+                  <div class="matrix-node active-node" id="nodeDooh" data-target="infoDooh">DOOH Реклама</div>
+                </div>
+                <div class="matrix-quadrant top-right">
+                  <span class="quadrant-title">Стратегические проекты</span>
+                  <div class="matrix-node" id="nodeScoring" data-target="infoScoring">Скоринг API</div>
+                </div>
+                <div class="matrix-quadrant bottom-left">
+                  <span class="quadrant-title">Низкий приоритет</span>
+                </div>
+                <div class="matrix-quadrant bottom-right">
+                  <span class="quadrant-title">Капиталоемкие проекты</span>
+                  <div class="matrix-node" id="nodeEv" data-target="infoEv">EV Зарядки</div>
+                </div>
+                <div class="axis y-axis">Влияние (Доход) ➔</div>
+                <div class="axis x-axis">Сложность внедрения ➔</div>
+              </div>
+            </div>
+
+            <!-- Details Box -->
+            <div class="card glass-card matrix-details">
+              <h3>Детализация оценки</h3>
+              
+              <div class="matrix-info-pane active" id="infoDooh">
+                <h4 class="color-dooh-text">1. Smart DOOH (Первый приоритет)</h4>
+                <p><strong>Сложность:</strong> Низкая. Требует только установки дисплеев на шлагбаумы и софтверного обновления LPR ИИ-модели для определения марок авто.</p>
+                <p><strong>Реалистичность:</strong> 10/10. Рынок наружной рекламы в Казахстане испытывает дефицит качественных digital-носителей с высокой точностью таргетинга.</p>
+                <p><strong>Доходность:</strong> Высокая. Позволяет зарабатывать на каждом выезде авто.</p>
+              </div>
+
+              <div class="matrix-info-pane" id="infoScoring">
+                <h4 class="color-scoring-text">2. Скоринг API (Второй приоритет)</h4>
+                <p><strong>Сложность:</strong> Средняя. Требует проработки юридической базы согласий (GDPR/Закон о персональных данных РК) и API-интеграций с ИТ-системами банков.</p>
+                <p><strong>Реалистичность:</strong> 8/10. Банки Казахстана технологически продвинуты и готовы платить за качественные скоринговые фичи.</p>
+                <p><strong>Доходность:</strong> Максимальная в долгосрочной перспективе (чистый софтверный доход без физического обслуживания).</p>
+              </div>
+
+              <div class="matrix-info-pane" id="infoEv">
+                <h4 class="color-ev-text">3. EV-as-a-Service (Третий приоритет)</h4>
+                <p><strong>Сложность:</strong> Высокая. Требует партнерства с энергосетями, дистрибьюторами зарядных станций и прокладки силовых кабелей на парковках.</p>
+                <p><strong>Реалистичность:</strong> 7/10. Рост парка EV в РК неизбежен, но инфраструктурные проекты требуют времени и CAPEX.</p>
+                <p><strong>Доходность:</strong> Средняя, но создает мощный имиджевый эффект и удерживает премиальных клиентов.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 10: 12-Month Launch Roadmap -->
+        <article class="slide" id="slide-10">
+          <h2 class="slide-header">Дорожная карта запуска (6–12 месяцев)</h2>
+          
+          <div class="timeline-interactive">
+            <div class="timeline-nav">
+              <button class="time-btn active" data-phase="1">M1-M3: MVP & DOOH</button>
+              <button class="time-btn" data-phase="2">M4-M6: API & Скоринг</button>
+              <button class="time-btn" data-phase="3">M7-M12: EV & Масштаб</button>
+            </div>
+            
+            <div class="timeline-content-wrapper">
+              <div class="timeline-phase-content active" id="phase-1">
+                <h3>Фаза 1: Быстрый запуск Smart DOOH</h3>
+                <ul class="roadmap-steps">
+                  <li><strong>Техническая доработка:</strong> Обучение ИИ-модели LPR распознаванию марок и классов авто (точность >95%).</li>
+                  <li><strong>Оборудование:</strong> Закупка и установка первых 50 ярких всепогодных экранов на шлагбаумах топ-20 парковок в Алматы и Астане (Mega, Esentai, Аэропорты).</li>
+                  <li><strong>Продажи:</strong> Заключение первых контрактов с рекламными агентствами и крупными автодилерами на пилотные показы.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-phase-content" id="phase-2">
+                <h3>Фаза 2: Интеграция API и Финтех-скоринга</h3>
+                <ul class="roadmap-steps">
+                  <li><strong>Юридическая очистка:</strong> Разработка формы согласия на обработку данных в супераппах банков (Kaspi/Halyk/Forte).</li>
+                  <li><strong>API Разработка:</strong> Запуск скорингового шлюза Parqour Data Engine. Написание алгоритма скоринга (поездки, классы локаций, регулярность).</li>
+                  <li><strong>Пилот:</strong> Интеграция с пилотным банком для оценки заемщиков по автокредитам и кэшбек-категориям.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-phase-content" id="phase-3">
+                <h3>Фаза 3: EV Зарядки и масштабирование экосистемы</h3>
+                <ul class="roadmap-steps">
+                  <li><strong>Электро-инфраструктура:</strong> Партнерство со специализированными сетями (Volt/E-drive). Размещение первых станций на паркингах ТРЦ.</li>
+                  <li><strong>Софтверный хаб:</strong> Связывание системы зарядки с биллингом Parqour. Оплата сессии одной кнопкой в банковском приложении.</li>
+                  <li><strong>Масштаб:</strong> Развертывание Smart DOOH экранов на всю сеть (200+ объектов) и подключение новых банков РК к API.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 11: Partners & Risks -->
+        <article class="slide" id="slide-11">
+          <h2 class="slide-header">Партнеры и Риски</h2>
+          <div class="grid grid-2">
+            <div class="card glass-card">
+              <h3>Необходимые партнеры</h3>
+              <table class="partners-table">
+                <thead>
+                  <tr>
+                    <th>Партнер</th>
+                    <th>Роль в экосистеме</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Рекламные сейлз-хаусы</strong></td>
+                    <td>Продажа рекламы на экранах Parqour по всей стране.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>ИТ-департаменты банков</strong></td>
+                    <td>Интеграция скорингового API и виджета EV-зарядок.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Сети EV-зарядок</strong></td>
+                    <td>Поставка оборудования зарядок, Parqour дает трафик и биллинг.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Владельцы ТРЦ / БЦ</strong></td>
+                    <td>Согласование установки экранов и зарядных зон (RevShare).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card glass-card">
+              <h3>Анализ рисков и их минимизация</h3>
+              <div class="risk-item">
+                <span class="risk-badge critical">Высокий</span>
+                <strong>Риск конфиденциальности данных (GDPR/РК)</strong>
+                <p>Решение: Consent-based. Использование только деперсонализированных ID, передача скоринг-баллов только после согласия в банковском приложении.</p>
+              </div>
+              <div class="risk-item">
+                <span class="risk-badge medium">Средний</span>
+                <strong>Вандализм или поломка экранов на улице</strong>
+                <p>Решение: Антивандальные герметичные боксы с подогревом, страхование оборудования.</p>
+              </div>
+              <div class="risk-item">
+                <span class="risk-badge low">Низкий</span>
+                <strong>Медленный интернет на подземных паркингах</strong>
+                <p>Решение: Локальное кэширование баннеров на терминалах. Смена баннера происходит оффлайн.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 12: Smart City Infrastructure Challenge -->
+        <article class="slide" id="slide-12">
+          <h2 class="slide-header">Дополнительный вызов: Smart City Интеграция</h2>
+          <p class="section-lead">Parqour способен перерасти рамки просто коммерческой компании и стать центральным элементом умных городов Казахстана.</p>
+          
+          <div class="grid grid-3">
+            <div class="smart-city-card text-center">
+              <span class="big-icon">🚦</span>
+              <h3>Динамический трафик</h3>
+              <p>Передача обезличенных данных о загрузке парковок Акиматам в реальном времени. Это позволит разгрузить улицы от блуждающего трафика через дорожные табло и навигаторы.</p>
+            </div>
+
+            <div class="smart-city-card text-center">
+              <span class="big-icon">👮‍♂️</span>
+              <h3>Интеграция с Сергег</h3>
+              <p>Синхронизация LPR-камер Parqour с базами МВД/Сергек. Автоматическое выявление угнанных автомобилей или машин с неоплаченными штрафами/налогами при въезде.</p>
+            </div>
+
+            <div class="smart-city-card text-center">
+              <span class="big-icon">🍃</span>
+              <h3>Эко-мониторинг</h3>
+              <p>Анализ структуры автопарка (соотношение EV, гибридов, бензиновых авто). Помощь Акимату в планировании экологических зон города.</p>
+            </div>
+          </div>
+
+          <div class="alert-box tip mt-4">
+            <strong>Ценность для государства:</strong> Повышение безопасности, снижение пробок на 15-20% вокруг ТРЦ и цифровизация контроля без дополнительных бюджетных трат.
+          </div>
+        </article>
+
+        <!-- Slide 13: Conclusion -->
+        <article class="slide" id="slide-13">
+          <div class="hero-bg-glow"></div>
+          <div class="cover-content text-center">
+            <div class="badge-large">Заключение</div>
+            <h1 class="main-title">Parqour — Экосистема будущего</h1>
+            <p class="main-subtitle">Предложенные решения позволяют превратить стандартную парковочную сеть в цифровую платформу национального масштаба с высокой маржинальностью.</p>
+            
+            <div class="grid grid-3 mt-4">
+              <div class="metric-highlight">
+                <span class="metric-val">+30-40%</span>
+                <span class="metric-lbl">Прирост маржинальности</span>
+              </div>
+              <div class="metric-highlight">
+                <span class="metric-val">100%</span>
+                <span class="metric-lbl">Сохранение цен для водителей</span>
+              </div>
+              <div class="metric-highlight">
+                <span class="metric-val">Smart City</span>
+                <span class="metric-lbl">Готовый партнер Акиматов</span>
+              </div>
+            </div>
+
+            <div class="divider-glow mt-4"></div>
+            <p class="footer-sign">Спасибо за внимание! Готовы ответить на ваши вопросы.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Navigation Footer -->
+      <footer class="slide-footer">
+        <button class="btn btn-secondary" id="prevBtn" disabled>Назад</button>
+        <div class="slide-dots" id="slideDots"></div>
+        <button class="btn btn-primary" id="nextBtn">Вперед</button>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Injected Slide deck script specifically for presentation.html
+    document.addEventListener('DOMContentLoaded', () => {
+      let currentSlide = 1;
+      const totalSlides = 13;
+
+      const slides = document.querySelectorAll('.slide');
+      const navItems = document.querySelectorAll('.nav-item');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const currentSlideNum = document.getElementById('currentSlideNum');
+      const progressBar = document.getElementById('progressBar');
+      const slideDotsContainer = document.getElementById('slideDots');
+      const menuToggle = document.getElementById('menuToggle');
+      const sidebar = document.getElementById('sidebar');
+
+      // Create dots
+      for (let i = 1; i <= totalSlides; i++) {
+        const dot = document.createElement('div');
+        dot.classList.add('dot');
+        if (i === 1) dot.classList.add('active');
+        dot.dataset.slide = i;
+        dot.addEventListener('click', () => goToSlide(i));
+        slideDotsContainer.appendChild(dot);
+      }
+      
+      const dots = document.querySelectorAll('.dot');
+
+      function goToSlide(slideIndex, directionOverride = null) {
+        if (slideIndex < 1 || slideIndex > totalSlides) return;
+        
+        let direction = 'forward';
+        if (directionOverride) {
+          direction = directionOverride;
+        } else if (slideIndex < currentSlide) {
+          direction = 'backward';
+        }
+        
+        currentSlide = slideIndex;
+        
+        const updateDOM = () => {
+          slides.forEach(slide => slide.classList.remove('active'));
+          const activeSlide = document.getElementById(`slide-${currentSlide}`);
+          if (activeSlide) activeSlide.classList.add('active');
+          
+          navItems.forEach(item => {
+            item.classList.remove('active');
+            if (parseInt(item.dataset.slide) === currentSlide) {
+              item.classList.add('active');
+            }
+          });
+          
+          dots.forEach(dot => {
+            dot.classList.remove('active');
+            if (parseInt(dot.dataset.slide) === currentSlide) {
+              dot.classList.add('active');
+            }
+          });
+          
+          currentSlideNum.textContent = String(currentSlide).padStart(2, '0');
+          progressBar.style.width = `${(currentSlide / totalSlides) * 100}%`;
+          
+          prevBtn.disabled = currentSlide === 1;
+          nextBtn.textContent = (currentSlide === totalSlides) ? 'В начало' : 'Вперед';
+          
+          sidebar.classList.remove('open');
+          menuToggle.classList.remove('open');
+        };
+
+        if (document.startViewTransition) {
+          document.startViewTransition({
+            update: updateDOM,
+            types: [direction]
+          });
+        } else {
+          updateDOM();
+        }
+      }
+
+      prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1, 'backward'));
+      nextBtn.addEventListener('click', () => {
+        if (currentSlide === totalSlides) {
+          goToSlide(1, 'backward');
+        } else {
+          goToSlide(currentSlide + 1, 'forward');
+        }
+      });
+
+      document.querySelectorAll('.btn-next-slide').forEach(btn => {
+        btn.addEventListener('click', () => goToSlide(currentSlide + 1, 'forward'));
+      });
+
+      navItems.forEach(item => {
+        item.addEventListener('click', () => {
+          goToSlide(parseInt(item.dataset.slide));
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (document.activeElement.tagName === 'INPUT') return;
+        if (e.key === 'ArrowRight' || e.key === 'Space') {
+          nextBtn.click();
+        } else if (e.key === 'ArrowLeft') {
+          prevBtn.click();
+        }
+      });
+
+      menuToggle.addEventListener('click', () => {
+        sidebar.classList.toggle('open');
+        menuToggle.classList.toggle('open');
+      });
+
+      // Simple slide calc logic
+      const calcParkings = document.getElementById('calcParkings');
+      const calcTraffic = document.getElementById('calcTraffic');
+      const calcCpm = document.getElementById('calcCpm');
+      const calcScoringVolume = document.getElementById('calcScoringVolume');
+      const calcEvRate = document.getElementById('calcEvRate');
+
+      const valParkings = document.getElementById('valParkings');
+      const valTraffic = document.getElementById('valTraffic');
+      const valCpm = document.getElementById('valCpm');
+      const valScoring = document.getElementById('valScoring');
+      const valEv = document.getElementById('valEv');
+
+      const resDooh = document.getElementById('resDooh');
+      const resScoring = document.getElementById('resScoring');
+      const resEv = document.getElementById('resEv');
+      const resTotalAnnual = document.getElementById('resTotalAnnual');
+
+      function formatKZT(num) {
+        return new Intl.NumberFormat('ru-RU').format(Math.round(num)) + ' KZT';
+      }
+
+      function calc() {
+        const parkings = parseFloat(calcParkings.value);
+        const traffic = parseFloat(calcTraffic.value);
+        const cpm = parseFloat(calcCpm.value);
+        const scoringVolume = parseFloat(calcScoringVolume.value);
+        const evRate = parseFloat(calcEvRate.value);
+
+        valParkings.textContent = parkings;
+        valTraffic.textContent = traffic;
+        valCpm.textContent = formatKZT(cpm).replace(' KZT', '');
+        valScoring.textContent = new Intl.NumberFormat('ru-RU').format(scoringVolume);
+        valEv.textContent = evRate + '%';
+
+        const monthlyExits = parkings * traffic * 30;
+        const monthlyDooh = (monthlyExits / 1000) * cpm;
+        const monthlyScoring = scoringVolume * 200;
+        const monthlyEv = (monthlyExits * (evRate / 100)) * 0.20 * 35 * 25;
+
+        resDooh.textContent = formatKZT(monthlyDooh);
+        resScoring.textContent = formatKZT(monthlyScoring);
+        resEv.textContent = formatKZT(monthlyEv);
+        resTotalAnnual.textContent = formatKZT((monthlyDooh + monthlyScoring + monthlyEv) * 12);
+      }
+
+      [calcParkings, calcTraffic, calcCpm, calcScoringVolume, calcEvRate].forEach(s => s.addEventListener('input', calc));
+      calc();
+
+      // Matrix & Timeline simple toggles
+      document.querySelectorAll('.matrix-node').forEach(node => {
+        node.addEventListener('click', () => {
+          document.querySelectorAll('.matrix-node').forEach(n => n.classList.remove('active-node'));
+          node.classList.add('active-node');
+          document.querySelectorAll('.matrix-info-pane').forEach(p => p.classList.remove('active'));
+          document.getElementById(node.dataset.target).classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.time-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.time-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          document.querySelectorAll('.timeline-phase-content').forEach(p => p.classList.remove('active'));
+          document.getElementById(`phase-${btn.dataset.phase}`).classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
